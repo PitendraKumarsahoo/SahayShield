@@ -1,0 +1,18 @@
+{
+  "name": "sahayshield",
+  "version": "1.0.0",
+  "description": "Minimal Slack Bolt App and MCP Server for fraud/scam detection",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "mcp": "node index.js --mcp"
+  },
+  "dependencies": {
+    "@google/genai": "^2.11.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@slack/bolt": "^3.21.4",
+    "dotenv": "^16.4.5",
+    "openai": "^6.46.0"
+  }
+}
